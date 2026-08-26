@@ -1,0 +1,19 @@
+@use "../utilities/variables";
+
+.diseno-nav {
+    background-color: variables.$color-ppal;
+    padding-inline: 3rem;
+
+}
+
+.nav-logo {
+    width: 5rem;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: variables.$color-texto;
+    font-family: variables.$fuente-ppal;
+}
