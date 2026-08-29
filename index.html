@@ -13,58 +13,60 @@
 
 <body>
     <header>
-        <div class="navbar fixed-top container-fluid diseno-nav">
-            <a class="navbar navbar-brand" href="./index.html">
-                <img class="nav-logo" src="./assets/imgs/logosinfondo.png" alt="Logo"
-                    class="d-inline-block align-text-top">
-            </a>
-            <h1 class="titulo-sitio d-none d-md-inline-block">Arreglos y Pintura CABA 🛠️</h1>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav text-end">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="./pages/contacto.html">Contacto</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./pages/galeria.html">Galeria</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./pages/materiales.html">Materiales</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        </nav>
+            <nav class="navbar fixed-top container-fluid diseno-nav mb-0">
+                <a class="navbar navbar-brand" href="./index.html">
+                    <img class="nav-logo" src="./assets/imgs/logosinfondo.png" alt="Logo"
+                        class="d-inline-block align-text-top">
+                </a>
+                <h1 class="titulo-sitio d-none d-md-inline-block">Arreglos y Pintura CABA 🛠️</h1>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav text-end">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./pages/contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/galeria.html">Galeria</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/materiales.html">Materiales</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/nosotros.html">Nosotros</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
     </header>
 
-    <main>
-        <section>
-            <div>
-                <div>
-                    <h2>Mantenimiento, arreglos y pintura edilicia profesional.</h2>
-                    <p>¡Pedí tu presupuesto sin cargo hoy!</p>
-                </div>
-                <div>
-                    <p>
-                        Transformamos y protegemos tus espacios con acabados de alta calidad. Nos especializamos en la
-                        renovación, mantenimiento y pintura integral de edificios, locales comerciales y residencias.
-                        Garantizamos durabilidad, cumplimiento de plazos y un equipo técnico altamente calificado para
-                        revalorizar tu patrimonio edilicio.
-                    </p>
-                    <img src="./assets/imgs/flayer.png" alt="">
-                </div>
+    <main class="home-main">
+        <section class="hero-section">
+            <!-- Contenedor para los textos (columna izquierda) -->
+            <div class="hero-content">
+                <h2>Mantenimiento, arreglos y pintura edilicia profesional.</h2>
+                <p class="highlight-text">¡Pedí tu presupuesto sin cargo hoy!</p>
+
+                <p class="description-text">
+                    Transformamos y protegemos tus espacios con acabados de alta calidad.
+                    Nos especializamos en la renovación, mantenimiento y pintura integral de edificios,
+                    locales comerciales y residencias. Garantizamos durabilidad, cumplimiento de plazos
+                    y un equipo técnico altamente calificado para revalorizar tu patrimonio edilicio.
+                </p>
+            </div>
+
+            <!-- Contenedor para la imagen del folleto (columna derecha) -->
+            <div class="hero-image-container">
+                <img src="./assets/imgs/flayer.png" alt="Folleto de Arreglos y Pintura CABA" class="hero-img">
             </div>
         </section>
     </main>
+
 
     <footer class="footer">
         <!-- Agrupamos los textos en un contenedor para darles un mejor orden -->
