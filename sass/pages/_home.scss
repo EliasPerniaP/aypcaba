@@ -1,25 +1,21 @@
+@use "../utilities/variables";
+
 .home-main {
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px 20px 40px 20px; 
-    background-color: #ffffff;
+    padding: 0px 20px 60px 20px;
+    background-color: variables.$color-fondo;
 }
 
 .hero-section {
     display: grid;
-    // Por defecto en Escritorio: Dos columnas (el texto es más ancho que la imagen)
-    grid-template-columns: 1.1fr 0.9fr; 
+    grid-template-columns: 1.1fr 0.9fr;
     gap: 40px;
     max-width: 1200px;
     width: 100%;
     align-items: center;
-
-    // Se activa en pantallas chicas (Celulares y Tablets verticales)
-    @media (max-width: 767px) {
-        grid-template-columns: 1fr; // Pasa a una sola columna
-    }
 }
 
 .hero-content {
@@ -28,38 +24,26 @@
     gap: 20px;
 
     h2 {
-        font-size: 3.2rem; // Por defecto en Escritorio: Título imponente
-        color: #111111;
-        font-weight: 800; 
+        font-size: 3.2rem;
+        color: variables.$color-texto;
+        font-weight: 800;
         line-height: 1.2;
-        letter-spacing: -0.02em; 
+        letter-spacing: -0.02em;
         margin: 0;
-
-        @media (max-width: 767px) {
-            font-size: 2.2rem; // Se achica en celulares
-        }
     }
 
-    .highlight-text {
-        font-size: 1.4rem; // Por defecto en Escritorio
+    .resaltar-texto {
+        font-size: 1.4rem;
         font-weight: 700;
-        color: #0d6efd; 
+        color: variables.$color-esclusivo;
         margin: 0;
-
-        @media (max-width: 767px) {
-            font-size: 1.2rem; // Se achica en celulares
-        }
     }
 
-    .description-text {
-        font-size: 1.1rem; // Por defecto en Escritorio: Mayor legibilidad
+    .descripcion-texto {
+        font-size: 1.1rem;
         line-height: 1.6;
-        color: #4a4a4a; 
+        color: variables.$color-texto-sec;
         margin: 0;
-
-        @media (max-width: 767px) {
-            font-size: 1rem; // Se adapta a celulares
-        }
     }
 }
 
@@ -73,7 +57,32 @@
         max-width: 100%;
         height: auto;
         object-fit: contain;
-        border-radius: 12px; 
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+}
+
+@media (max-width: 767px) {
+    .home-main {
+        padding: 0px 15px 40px 15px;
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr; 
+        gap: 30px;
+    }
+
+    .hero-content {
+        h2 {
+            font-size: 2.2rem;
+        }
+
+        .resaltar-texto {
+            font-size: 1.2rem;
+        }
+
+        .descripcion-texto {
+            font-size: 1rem;
+        }
     }
 }

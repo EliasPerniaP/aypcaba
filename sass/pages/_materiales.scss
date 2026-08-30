@@ -1,0 +1,172 @@
+@use "../utilities/variables";
+
+// * {
+//     margin: 0;
+//     padding: 0;
+//     box-sizing: border-box;
+// }
+
+.body-materiales {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-materiales {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 70px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    background-color: #f5f5f5;
+}
+
+.slider-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    z-index: 1;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: opacity 0.6s ease-in-out;
+    /* Transición suave de desvanecido */
+}
+
+/* El producto que tenga la clase active se muestra con suavidad */
+.slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.content {
+    width: min(85vw, 420px);
+    position: absolute;
+    top: 50%;
+    left: 4rem;
+    transform: translateY(-50%);
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 2.5rem;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    display: none;
+
+    & .title {
+        font-family: 'Arial', sans-serif;
+        font-size: 2.2rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #f39c12;
+        margin-bottom: 0.5rem;
+    }
+
+    & .description {
+        font-family: 'Helvetica', sans-serif;
+        line-height: 1.6;
+        margin: 0 0 1.8rem 0;
+        font-size: 1rem;
+        color: #f5f5f5;
+    }
+
+    & button {
+        width: fit-content;
+        background-color: #f39c12;
+        color: #111111;
+        font-family: 'Arial', sans-serif;
+        font-weight: bold;
+        font-size: 0.95rem;
+        border: none;
+        border-radius: 0.5rem;
+        padding: 0.8rem 2rem;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(243, 156, 18, 0.2);
+        transition: all 0.2s ease-in-out;
+
+        &:hover {
+            background-color: #e67e22;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(230, 126, 34, 0.4);
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+}
+
+
+/* Mostramos el texto animado solo en el slide activo */
+.slide.active .content {
+    display: block;
+    animation: showText 0.5s ease-in-out 0.2s forwards;
+}
+
+@keyframes showText {
+    0% {
+        opacity: 0;
+        transform: translateY(calc(-50% + 30px));
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(-50%);
+    }
+}
+
+.nav {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    user-select: none;
+    display: flex;
+    gap: 1rem;
+
+    & .btn {
+        background-color: rgba(255, 255, 255, 0.8);
+        color: rgba(0, 0, 0, 0.7);
+        border: 2px solid rgba(0, 0, 0, 0.2);
+        padding: 0.75rem 1.2rem;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.2rem;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: all 0.2s ease;
+
+        &:hover {
+            background-color: rgb(255, 255, 255);
+            transform: scale(1.1);
+        }
+    }
+}
+
+/* --- RESPONSIVO CELULARES --- */
+@media (width < 650px) {
+    .content {
+        left: 5%;
+        width: 90vw;
+        padding: 1.5rem;
+
+        & .title {
+            font-size: 1.5rem;
+        }
+
+        & .description {
+            font-size: 0.85rem;
+        }
+    }
+}
