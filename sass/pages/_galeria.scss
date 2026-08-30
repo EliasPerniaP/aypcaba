@@ -2,21 +2,21 @@
 
 .gallery-main {
     max-width: 1200px;
-    margin: 0 auto 3rem; // Sin margen superior para respetar el padding-top: 8rem del body
+    margin: 0 auto 3rem; 
     padding: 2rem;
 
     .gallery-grid {
         list-style: none;
         display: grid;
-        grid-template-columns: repeat(3, 1fr); // 3 Columnas en Escritorio
+        grid-template-columns: repeat(3, 1fr); 
         gap: 2rem;
 
         .card-item {
             background-color: transparent;
-            height: 350px; // Altura fija para que la tarjeta mantenga proporciones al girar
-            perspective: 1000px; // Necesario para el efecto 3D de profundidad
+            height: 350px;
+            perspective: 1000px;
 
-            // Contenedor que rota sobre su propio eje
+
             .card-inner {
                 position: relative;
                 width: 100%;
@@ -28,24 +28,21 @@
                 border-radius: 12px;
             }
 
-            // Activación del giro al pasar el puntero
             &:hover .card-inner {
                 transform: rotateY(180deg);
             }
 
-            // Estilos comunes para ambas caras de la tarjeta
             .card-front,
             .card-back {
                 position: absolute;
                 width: 100%;
                 height: 100%;
                 -webkit-backface-visibility: hidden;
-                backface-visibility: hidden; // Oculta la cara trasera mientras no se gira
+                backface-visibility: hidden;
                 border-radius: 12px;
                 overflow: hidden;
             }
 
-            // Cara frontal (Imagen limpia)
             .card-front {
                 background-color: #ffffff;
                 display: flex;
@@ -53,15 +50,15 @@
                 img {
                     width: 100%;
                     height: 100%;
-                    object-fit: cover; // Ajusta las imágenes sin deformarlas
+                    object-fit: cover;
                 }
             }
 
-            // Cara trasera (Información del servicio con colores corporativos)
+
             .card-back {
-                background-color: variables.$color-ppal; // Fondo azul corporativo
+                background-color: variables.$color-ppal;
                 color: #ffffff;
-                transform: rotateY(180deg); // Inversión inicial obligatoria
+                transform: rotateY(180deg);
                 display: flex;
                 flex-direction: column;
                 justify-content: center;
@@ -88,20 +85,18 @@
     }
 }
 
-// -------------------------------------------------------------
-// ÚNICO MEDIA QUERY AL FINAL (Para tablets y celulares)
-// -------------------------------------------------------------
+
 @media (max-width: 992px) {
     .gallery-main {
         margin: 0 1rem 2rem;
         padding: 1rem 0;
 
         .gallery-grid {
-            grid-template-columns: 1fr; // Se apilan de forma vertical en móvil y tablet
+            grid-template-columns: 1fr;
             gap: 1.5rem;
 
             .card-item {
-                height: 300px; // Reducción leve de la altura en pantallas compactas
+                height: 300px;
             }
         }
     }

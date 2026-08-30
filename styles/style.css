@@ -1,4 +1,3 @@
-@charset "UTF-8";
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 *,
 *::before,
@@ -456,10 +455,8 @@ h1 {
   background-size: contain;
   background-repeat: no-repeat;
   transition: opacity 0.6s ease-in-out;
-  /* Transición suave de desvanecido */
 }
 
-/* El producto que tenga la clase active se muestra con suavidad */
 .slide.active {
   opacity: 1;
   z-index: 2;
@@ -518,7 +515,6 @@ h1 {
   transform: translateY(0);
 }
 
-/* Mostramos el texto animado solo en el slide activo */
 .slide.active .content {
   display: block;
   animation: showText 0.5s ease-in-out 0.2s forwards;
@@ -561,7 +557,6 @@ h1 {
   transform: scale(1.1);
 }
 
-/* --- RESPONSIVO CELULARES --- */
 @media (width < 650px) {
   .content {
     left: 5%;

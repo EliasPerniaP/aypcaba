@@ -116,13 +116,10 @@
     }
 }
 
-// -------------------------------------------------------------
-// ÚNICO MEDIA QUERY AL FINAL (Desktop-First)
-// -------------------------------------------------------------
 @media (max-width: 768px) {
     .contact-main {
         grid-template-columns: 1fr;
-        margin: 0 1rem 2rem; // Mantiene el centrado horizontal usando márgenes laterales fluidos
+        margin: 0 1rem 2rem;
         padding: 1.5rem;
         gap: 2rem;
 

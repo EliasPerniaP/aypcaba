@@ -2,11 +2,11 @@
 
 .about-main {
     max-width: 1200px;
-    margin: 0 auto 4rem; // Sin margen superior para respetar el padding-top: 8rem de tu body
+    margin: 0 auto 4rem;
     padding: 0 2rem;
     display: flex;
     flex-direction: column;
-    gap: 5rem; // Espaciado amplio y elegante entre cada fila del zig-zag
+    gap: 5rem;
 
     .about-row {
         display: flex;
@@ -14,7 +14,6 @@
         gap: 4rem;
         width: 100%;
 
-        // Magia del Zig-Zag automático: Invierte el orden de los elementos en las filas pares (2, 4, etc.)
         &:nth-child(even) {
             flex-direction: row-reverse;
         }
@@ -27,7 +26,7 @@
 
             img {
                 width: 100%;
-                max-width: 500px; // Evita que las imágenes se agranden desproporcionadamente
+                max-width: 500px;
                 height: auto;
                 border-radius: 12px;
                 box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
@@ -60,17 +59,13 @@
     }
 }
 
-// -------------------------------------------------------------
-// ÚNICO MEDIA QUERY AL FINAL (Desktop-First para Móviles)
-// -------------------------------------------------------------
 @media (max-width: 768px) {
     .about-main {
         margin: 0 1rem 3rem;
         padding: 0;
-        gap: 3.5rem; // Reducimos espacio entre bloques en celular
+        gap: 3.5rem;
 
         .about-row {
-            // Desactivamos el zig-zag horizontal en móviles para que todo caiga en una sola columna limpia
             flex-direction: column !important;
             gap: 1.5rem;
 
@@ -78,16 +73,16 @@
                 width: 100%;
 
                 img {
-                    max-width: 100%; // La imagen toma el ancho total seguro de la pantalla móvil
+                    max-width: 100%;
                 }
             }
 
             .about-text {
                 width: 100%;
-                text-align: left; // Lectura natural en móviles
+                text-align: left;
 
                 h2 {
-                    font-size: 1.8rem; // Reducción ligera de título para pantallas chicas
+                    font-size: 1.8rem;
                 }
 
                 p {

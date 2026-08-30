@@ -1,18 +1,17 @@
 @use "./variables";
 
-// Reset básico y moderno
 *,
 *::before,
 *::after {
-    box-sizing: border-box; // Evita que el padding altere el ancho de las cajas
-    margin: 0; // Quita márgenes por defecto
-    padding: 0; // Quita paddings por defecto
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    min-height: 100vh; // Asegura que el fondo cubra toda la pantalla
-    line-height: 1.5; // Mejora la lectura del texto
-    -webkit-font-smoothing: antialiased; // Suaviza las fuentes
+    min-height: 100vh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
     padding-top: 7rem;
     background-color: variables.$color-fondo;
     p{
@@ -25,16 +24,16 @@ picture,
 video,
 canvas,
 svg {
-    display: block; // Quita espacios vacíos extraños abajo de las imágenes
-    max-width: 100%; // Hace que las imágenes sean responsivas
+    display: block;
+    max-width: 100%;
 }
 
 ul,
 ol {
-    list-style: none; // Quita los puntitos de las listas (útil para menús)
+    list-style: none;
 }
 
 a {
-    text-decoration: none; // Quita el subrayado molesto de los enlaces
-    color: inherit; // Hace que el enlace herede el color de su contenedor
+    text-decoration: none;
+    color: inherit;
 }
